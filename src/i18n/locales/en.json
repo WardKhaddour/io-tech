@@ -1,0 +1,36 @@
+{
+  "actions": {
+    "subscribe": "Subscribe",
+    "bookAppointment": "Book Appointment"
+  },
+  "forms": {
+    "emailPH": "Email"
+  },
+  "links": {
+    "home": "Home",
+    "aboutUs": "About us",
+    "services": "Services",
+    "blog": "Blog",
+    "ourTeam": "Our Team",
+    "contactUs": "Contact us",
+    "contacts": "Contacts",
+    "about": "About",
+    "strategy": "Our Strategy",
+    "advantages": "Our Advantages",
+    "responsibility": "Social Responsibility",
+    "ourServices": "Our Services",
+    "readMore": "Read More",
+    "back": "Back"
+  },
+  "copyRights": {
+    "title": "All rights reserved"
+  },
+  "team": {
+    "title": "Our Team",
+    "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s"
+  },
+  "testimonials": {
+    "title": "What our clients are saying",
+    "description": "Our clients range from individual investors, to local, international as well as fortune 500 companies.Our clients range from individual investors, to local, international as well as fortune 500 companies."
+  }
+}

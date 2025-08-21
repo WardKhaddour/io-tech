@@ -1,0 +1,6 @@
+export * from './banner'
+export * from './footer'
+export * from './header'
+export * from './nav-link'
+export * from './team'
+export * from './testimonials'

@@ -1,0 +1,24 @@
+{
+  "nav": {
+    "about": "من نحن",
+    "services": "الخدمات",
+    "team": "الفريق",
+    "contact": "اتصل بنا",
+    "searchPlaceholder": "ابحث...",
+    "language": "EN"
+  },
+  "hero": {
+    "title": "نصنع هويات مؤثرة",
+    "subtitle": "تصميم وتطوير واستراتيجية لشركات عصرية"
+  },
+  "team": { "title": "فريقنا" },
+  "clients": { "title": "عملاؤنا" },
+  "footer": {
+    "links": "روابط",
+    "subscribe": "اشترك",
+    "emailPH": "أدخل بريدك الإلكتروني",
+    "thanks": "شكرًا لاشتراكك!",
+    "subscribeBtn": "اشتراك"
+  },
+  "search": { "title": "نتائج البحث", "services": "الخدمات", "team": "الفريق" }
+}

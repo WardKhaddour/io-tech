@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --color-brown: #4b2615;
+  --color-grey: #1e1e1e;
+  --color-light-grey: #f3f3f3;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-poppins), Arial, Helvetica, sans-serif;
+}
