@@ -1,14 +1,15 @@
 import { createSlice } from '@reduxjs/toolkit'
+import { Locale } from 'next-intl'
 
-type LanguageState = { language: 'en' | 'ar' }
+type LanguageState = { language: Locale }
 const initialState: LanguageState = { language: 'en' }
 
 const languageSlice = createSlice({
   name: 'language',
   initialState,
   reducers: {
-    toggleLanguage: state => {
-      state.language = state.language === 'en' ? 'ar' : 'en'
+    toggleLanguage: (state, action: { payload: { language: Locale } }) => {
+      state.language = action.payload.language
     },
   },
 })

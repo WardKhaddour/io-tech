@@ -1,11 +1,13 @@
 import { configureStore } from '@reduxjs/toolkit'
 import { TypedUseSelectorHook, useDispatch, useSelector } from 'react-redux'
 import { languageReducer } from './language-slice'
-import { searchReducer } from './search-slice'
 
+/**
+ * Zustand store could be enough for managing language state instead of redux toolkit
+ 
+ */
 export const store = configureStore({
   reducer: {
-    search: searchReducer,
     language: languageReducer,
   },
 })

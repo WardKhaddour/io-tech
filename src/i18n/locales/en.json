@@ -4,7 +4,11 @@
     "bookAppointment": "Book Appointment"
   },
   "forms": {
-    "emailPH": "Email"
+    "emailPH": "Email",
+    "searchPH": "Search",
+    "subscribeSuccess": "Subscription successful",
+    "subscribeFailed": "Subscription failed",
+    "invalidEmail": "Invalid email address"
   },
   "links": {
     "home": "Home",
@@ -20,6 +24,7 @@
     "responsibility": "Social Responsibility",
     "ourServices": "Our Services",
     "readMore": "Read More",
+    "learnMore": "Learn More",
     "back": "Back"
   },
   "copyRights": {
@@ -32,5 +37,10 @@
   "testimonials": {
     "title": "What our clients are saying",
     "description": "Our clients range from individual investors, to local, international as well as fortune 500 companies.Our clients range from individual investors, to local, international as well as fortune 500 companies."
+  },
+  "services": {
+    "title": "Search results",
+    "noResultsForTerm": "No result found for {term}",
+    "noServicesAvailable": "No service available"
   }
 }

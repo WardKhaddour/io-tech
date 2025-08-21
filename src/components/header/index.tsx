@@ -1,32 +1,26 @@
 import { Link } from '@/i18n/navigation'
+import { getServices } from '@/lib/api/services'
 import { getTranslations } from 'next-intl/server'
-import { FiChevronDown, FiHome, FiSearch } from 'react-icons/fi'
+import { FiChevronDown, FiHome } from 'react-icons/fi'
 import { NavLink } from '../nav-link'
 import { MobileNav } from './mobile-nav'
+import { SearchForm } from './search-form'
 
 export const Header = async () => {
   const t = await getTranslations()
+  const services = await getServices()
+
   const links = [
-    { name: 'home', label: t('links.home'), href: '#' },
+    { name: 'home', label: t('links.home'), href: '/' },
     { name: 'aboutUs', label: t('links.aboutUs'), href: '#' },
     {
       name: 'services',
       label: t('links.services'),
       href: '#',
-      dropdown: [
-        { label: 'Web Development', href: '#' },
-        { label: 'Mobile App Development', href: '#' },
-        { label: 'UI/UX Design', href: '#' },
-        { label: 'Digital Marketing', href: '#' },
-        { label: 'SEO Optimization', href: '#' },
-        { label: 'E-commerce Solutions', href: '#' },
-        { label: 'Cloud Services', href: '#' },
-        { label: 'Data Analytics', href: '#' },
-        { label: 'IT Consulting', href: '#' },
-        { label: 'Cyber Security', href: '#' },
-        { label: 'Content Management', href: '#' },
-        { label: 'Social Media Management', href: '#' },
-      ],
+      dropdown: services.map(service => ({
+        label: service.title,
+        href: `/services/${service.slug}`,
+      })),
     },
     { name: 'blog', label: t('links.blog'), href: '#' },
     { name: 'ourTeam', label: t('links.ourTeam'), href: '#' },
@@ -46,7 +40,7 @@ export const Header = async () => {
               <NavLink
                 href={link.href}
                 className={{
-                  active: 'text-white underline underline-offset-4',
+                  active: 'underline underline-offset-4',
                   main: 'flex items-center gap-1 py-2 transition-colors hover:text-gray-300',
                 }}
               >
@@ -56,8 +50,8 @@ export const Header = async () => {
                 )}
               </NavLink>
 
-              {link.dropdown && (
-                <div className='bg-brown fixed top-15 left-1/2 z-50 w-[90vw] -translate-x-1/2 -translate-y-full transform p-8 text-white opacity-0 shadow-2xl transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100'>
+              {link.dropdown ? (
+                <div className='bg-brown fixed top-15 left-1/2 -z-10 w-[90vw] -translate-x-1/2 -translate-y-full transform p-8 text-white opacity-0 shadow-2xl transition-all duration-300 group-hover:z-50 group-hover:translate-y-0 group-hover:opacity-100'>
                   <div className='mx-auto max-w-7xl'>
                     <div className='grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4'>
                       {link.dropdown.map((item, idx) => (
@@ -72,15 +66,13 @@ export const Header = async () => {
                     </div>
                   </div>
                 </div>
-              )}
+              ) : null}
             </div>
           ))}
         </nav>
 
         <div className='hidden items-center justify-end gap-4 md:flex'>
-          <Link href='#' className='transition-colors hover:text-gray-300'>
-            <FiSearch className='text-xl' />
-          </Link>
+          <SearchForm />
           <Link
             href='#'
             className='rounded border border-current px-4 py-2 text-sm transition'

@@ -16,6 +16,13 @@ type Props = {
   children: React.ReactNode
   params: Promise<{ locale: string }>
 }
+export const metadata = {
+  title: 'IO Tech',
+  description: "World's leading software development",
+  keywords: 'software, saas',
+  author: 'John doe',
+  viewport: 'width=device-width, initial-scale=1',
+}
 
 export default async function RootLayout({ children, params }: Props) {
   const { locale } = await params

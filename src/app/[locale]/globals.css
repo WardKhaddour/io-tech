@@ -3,8 +3,10 @@
 
 @theme {
   --color-brown: #4b2615;
+  --color-light-brown: #643f2e;
   --color-grey: #1e1e1e;
   --color-light-grey: #f3f3f3;
+  --color-purple: #15143966;
 }
 
 body {
